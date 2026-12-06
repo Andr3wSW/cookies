@@ -1,14 +1,459 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cookies</title>
-</head>
-<body>
-    <h1>Mr Andrew's Cookies</h1>
+    <meta name="theme-color" content="#f8f5ef">
+    <meta name="description" content="Freshly baked cookies, brownies, and more at Mr. Andrew's Cookies.">
+    <title>Mr. Andrew's Cookies | Freshly Baked Happiness</title>
 
-    <p>The best cookies in town</p>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        <p>♡ Baked with love, delivered with a smile. ♡</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">✳</span>
+                <span>Mr. Andrew's <strong>Cookies</strong></span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#products">Our Treats</a>
+                <a href="#about">Our Story</a>
+            </div>
+
+            <button class="cart-button" id="open-cart" aria-label="Open shopping cart">
+                <span>Cart</span>
+                <span class="cart-icon">♧</span>
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+
+            <button class="mobile-menu-button" id="mobile-menu-button" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#home">Home</a>
+            <a href="#products">Our Treats</a>
+            <a href="#about">Our Story</a>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+
+                <div class="hero-text">
+                    <span class="eyebrow">MADE FRESH, MADE WITH LOVE</span>
+
+                    <h1>
+                        A little sweetness<br>
+                        goes a <span>long way.</span>
+                    </h1>
+
+                    <p>
+                        From gooey chocolate chip cookies to deliciously
+                        fudgy brownies, there's always something sweet
+                        waiting for you.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#products" class="button button-primary">
+                            Explore Our Treats <span>→</span>
+                        </a>
+                        <a href="#about" class="text-link">Our Story ↗</a>
+                    </div>
+
+                    <div class="hero-details">
+                        <div>
+                            <strong>100%</strong>
+                            <span>Made with love</span>
+                        </div>
+                        <div>
+                            <strong>Fresh</strong>
+                            <span>Every batch</span>
+                        </div>
+                        <div>
+                            <strong>Delicious</strong>
+                            <span>Every bite</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-image-main">
+                        <img
+                            src=""
+                            data-placeholder="hero"
+                            alt="Freshly baked chocolate chip cookies"
+                            class="hero-photo"
+                        >
+                        <div class="hero-image-caption">
+                            <span>FRESH FROM THE OVEN</span>
+                            <strong>Made to make you smile.</strong>
+                        </div>
+                    </div>
+
+                    <div class="floating-note">
+                        <span>♡</span>
+                        <div>
+                            <strong>Sweet moments</strong>
+                            <small>Start right here.</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-decoration">✳</div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Benefits -->
+        <section class="benefits">
+            <div class="container benefits-grid">
+
+                <div class="benefit">
+                    <span class="benefit-icon">♡</span>
+                    <div>
+                        <strong>Made with Love</strong>
+                        <p>A little extra care in every batch.</p>
+                    </div>
+                </div>
+
+                <div class="benefit">
+                    <span class="benefit-icon">✳</span>
+                    <div>
+                        <strong>Freshly Baked</strong>
+                        <p>Sweet treats worth looking forward to.</p>
+                    </div>
+                </div>
+
+                <div class="benefit">
+                    <span class="benefit-icon">♧</span>
+                    <div>
+                        <strong>Something for Everyone</strong>
+                        <p>Find your next favorite treat.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Products -->
+        <section class="products-section section-padding" id="products">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">THE GOOD STUFF</span>
+                        <h2>Our sweet <span>selection.</span></h2>
+                        <p>Little bites of happiness, baked just right.</p>
+                    </div>
+
+                    <span class="product-total" id="product-total">4 TREATS</span>
+                </div>
+
+
+                <!-- Filters -->
+                <div class="product-toolbar">
+
+                    <div class="filter-buttons" id="filter-buttons">
+                        <button class="filter-button active" data-filter="All">All Treats</button>
+                        <button class="filter-button" data-filter="Cookies">Cookies</button>
+                        <button class="filter-button" data-filter="Brownies">Brownies</button>
+                        <button class="filter-button" data-filter="Cupcakes">Cupcakes</button>
+                    </div>
+
+                    <div class="product-tools">
+
+                        <label class="search-box">
+                            <span>⌕</span>
+                            <input type="search" id="product-search" placeholder="Find something sweet..." aria-label="Search products">
+                        </label>
+
+                        <select id="product-sort" class="sort-select" aria-label="Sort products">
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="name">Name: A–Z</option>
+                        </select>
+
+                    </div>
+                </div>
+
+
+                <!-- Product Grid -->
+                <div class="product-grid" id="product-grid">
+                    <!-- Products generated by JavaScript -->
+                </div>
+
+                <div class="no-products hidden" id="no-products">
+                    <span>♡</span>
+                    <h3>No treats found.</h3>
+                    <p>Try another search or category.</p>
+                    <button class="button button-dark" id="reset-filters">Show All Treats</button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About -->
+        <section class="about-section section-padding" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src=""
+                        data-placeholder="about"
+                        alt="Freshly baked homemade desserts"
+                    >
+                    <div class="about-image-label">
+                        <span>♡</span>
+                        <strong>Sweetness in every detail.</strong>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="eyebrow">A LITTLE ABOUT US</span>
+
+                    <h2>Good treats.<br>Good <span>memories.</span></h2>
+
+                    <p>
+                        Welcome to Mr. Andrew's Cookies, where every
+                        treat is an opportunity to make someone's day
+                        a little sweeter.
+                    </p>
+
+                    <p>
+                        Whether you're celebrating something special,
+                        sharing with friends, or simply treating yourself,
+                        we're here to make every moment a little more delicious.
+                    </p>
+
+                    <a href="#products" class="button button-primary">
+                        Find Your Favorite <span>→</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <div class="container cta-content">
+                <span>♡ A LITTLE SOMETHING SWEET</span>
+                <h2>Your next favorite treat<br>is just a click away.</h2>
+                <a href="#products" class="button button-light">Shop Our Treats →</a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-icon">✳</span>
+                    <span>Mr. Andrew's <strong>Cookies</strong></span>
+                </a>
+
+                <p>Making life a little sweeter, one treat at a time.</p>
+            </div>
+
+            <div class="footer-links">
+                <strong>Explore</strong>
+                <a href="#home">Home</a>
+                <a href="#products">Our Treats</a>
+                <a href="#about">Our Story</a>
+            </div>
+
+            <div class="footer-links">
+                <strong>Good to Know</strong>
+                <a href="#products">Browse Menu</a>
+                <a href="#products">Shopping Cart</a>
+                <a href="#home">Back to Top ↑</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© <span id="year"></span> Mr. Andrew's Cookies. All rights reserved.</span>
+            <span>Made with ♡ and a little sugar.</span>
+        </div>
+    </footer>
+
+
+    <!-- Cart Overlay -->
+    <div class="overlay" id="cart-overlay"></div>
+
+    <!-- Cart Drawer -->
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+
+        <div class="drawer-header">
+            <div>
+                <span class="eyebrow">YOUR GOODIES</span>
+                <h2>Your Cart <span id="drawer-count">(0)</span></h2>
+            </div>
+            <button class="close-button" id="close-cart" aria-label="Close cart">×</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- Cart generated by JavaScript -->
+        </div>
+
+        <div class="empty-cart hidden" id="empty-cart">
+            <span>♡</span>
+            <h3>Your cart is looking a little empty.</h3>
+            <p>Let's fix that with something sweet.</p>
+            <button class="button button-primary" id="continue-shopping">Explore Treats</button>
+        </div>
+
+        <div class="cart-footer" id="cart-footer">
+
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <strong id="cart-subtotal">$0.00</strong>
+            </div>
+
+            <p class="cart-note">Shipping and taxes are not included in this showcase.</p>
+
+            <button class="button button-primary checkout-button" id="checkout-button">
+                Continue to Checkout <span>→</span>
+            </button>
+
+            <button class="continue-button" id="continue-shopping-bottom">
+                Continue Shopping
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkout-modal" aria-hidden="true">
+
+        <div class="checkout-modal">
+
+            <div class="modal-header">
+                <div>
+                    <span class="eyebrow">ALMOST THERE!</span>
+                    <h2>Checkout</h2>
+                </div>
+                <button class="close-button" id="close-checkout" aria-label="Close checkout">×</button>
+            </div>
+
+            <div id="checkout-content">
+
+                <div class="checkout-summary">
+                    <div>
+                        <span>Your order</span>
+                        <strong id="checkout-total">$0.00</strong>
+                    </div>
+                    <div id="checkout-items"></div>
+                </div>
+
+                <form id="checkout-form">
+
+                    <h3>Your Details</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name</label>
+                            <input type="text" id="first-name" name="firstName" required placeholder="Andrew">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="last-name">Last Name</label>
+                            <input type="text" id="last-name" name="lastName" required placeholder="Smith">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="you@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-type">Order Type</label>
+                        <select id="order-type" name="orderType">
+                            <option value="Pickup">Pickup</option>
+                            <option value="Delivery">Delivery (Showcase only)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-notes">Special Instructions (Optional)</label>
+                        <textarea id="order-notes" name="notes" rows="3" placeholder="Any special requests?"></textarea>
+                    </div>
+
+                    <div class="showcase-notice">
+                        <span>♡</span>
+                    </div>
+
+                    <button type="submit" class="button button-primary checkout-submit">
+                        Place Order <span>→</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Confirmation -->
+            <div class="order-success hidden" id="order-success">
+                <div class="success-icon">✓</div>
+                <span class="eyebrow">ORDER CONFIRMED</span>
+                <h2>Sweet success!</h2>
+                <p>Your showcase order has been created. Thanks for stopping by!</p>
+
+                <div class="success-details" id="success-details"></div>
+
+                <button class="button button-primary" id="finish-order">
+                    Back to Shopping
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
 </body>
 </html>
-
