@@ -25,7 +25,7 @@ const products = [
         name: "Chocolate Chip Cookies",
         category: "Cookies",
         description: "Classic, soft-baked cookies loaded with rich chocolate chips.",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZG71_hcLW5CvhrQ0D1EggTFxTmxaX8PN5RCPAmvVAeQ&s=10",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaCE1MpgxN3YbAj1fnchnBwn3io6Jwe_shwj6JO5Jlvw&s=10",
 
         priceTiers: [
             { qty: 1, price: 3.99 },
@@ -42,7 +42,7 @@ const products = [
         name: "Fudgy Brownies",
         category: "Brownies",
         description: "Rich, chocolatey brownies with a soft center and a deliciously fudgy texture.",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQW0VIwgqEJXi75tbhiJuv9ojkorDTmGvXn3Ml29AvQA&s=10",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ5kNKYRtiiZAnZV61Az-0cRbuVnX75dGJMS4SzTY64w&s=10",
 
         priceTiers: [
             { qty: 1, price: 4.49 },
@@ -59,7 +59,7 @@ const products = [
         name: "Classic Sugar Cookies",
         category: "Cookies",
         description: "Soft, buttery sugar cookies with just the right amount of sweetness.",
-        image: "",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeFhk1clod_soXtw2GLUJWTcVfFm3DnIn8CavXDHKL4w&s=10",
 
         priceTiers: [
             { qty: 1, price: 2.99 },
@@ -76,7 +76,7 @@ const products = [
         name: "Vanilla Cupcakes",
         category: "Cupcakes",
         description: "Fluffy vanilla cupcakes topped with smooth, creamy frosting.",
-        image: "",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS75MVGjYTLEs0eYrE8Rtjo-RWuqTM_ndLyGbVy5yxMiQ&s=10",
 
         priceTiers: [
             { qty: 1, price: 3.49 },
