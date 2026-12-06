@@ -209,27 +209,29 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    function setupStaticImages() {
+function setupStaticImages() {
 
-        const heroImage = document.querySelector('[data-placeholder="hero"]');
-        const aboutImage = document.querySelector('[data-placeholder="about"]');
+    const heroImage = document.querySelector('[data-placeholder="hero"]');
+    const aboutImage = document.querySelector('[data-placeholder="about"]');
 
-        const heroProduct = products[0];
-
-        if (heroImage) {
-            setupImage(heroImage, getImage(heroProduct), "🍪");
-        }
-
-        if (aboutImage) {
-            const image = products.find(p => getImage(p));
-
-            setupImage(
-                aboutImage,
-                image ? getImage(image) : "",
-                "♡"
-            );
-        }
+    // Hero image
+    if (heroImage) {
+        setupImage(
+            heroImage,
+            products[0].image,
+            "🍪"
+        );
     }
+
+    // About image — YOUR CUSTOM IMAGE
+    if (aboutImage) {
+        setupImage(
+            aboutImage,
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4-BtrSMfzAab9a-LnzD-gPNfEs5ey8N8i6OmMKjw6aQ&s",
+            "♡"
+        );
+    }
+}
 
 
     // PRODUCT DISPLAY
