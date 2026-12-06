@@ -25,7 +25,7 @@ const products = [
         name: "Chocolate Chip Cookies",
         category: "Cookies",
         description: "Classic, soft-baked cookies loaded with rich chocolate chips.",
-        image: "",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZG71_hcLW5CvhrQ0D1EggTFxTmxaX8PN5RCPAmvVAeQ&s=10",
 
         priceTiers: [
             { qty: 1, price: 3.99 },
@@ -42,7 +42,7 @@ const products = [
         name: "Fudgy Brownies",
         category: "Brownies",
         description: "Rich, chocolatey brownies with a soft center and a deliciously fudgy texture.",
-        image: "",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQW0VIwgqEJXi75tbhiJuv9ojkorDTmGvXn3Ml29AvQA&s=10",
 
         priceTiers: [
             { qty: 1, price: 4.49 },
