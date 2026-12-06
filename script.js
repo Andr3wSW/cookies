@@ -218,8 +218,7 @@ function setupStaticImages() {
     if (heroImage) {
         setupImage(
             heroImage,
-            products[0].image,
-            "🍪"
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHYNtBGnt8XxycPSo6AYHekVHW4VV5o5KHXaVmCuKapg&s=10"
         );
     }
 
